@@ -1,0 +1,38 @@
+{
+  "model_name": "Polynomial (deg 2)",
+  "degree": 2,
+  "features": [
+    "temperature_C",
+    "duration_h",
+    "composition_pct"
+  ],
+  "target": "tensile_strength_MPa",
+  "feature_ranges": {
+    "temperature_C": [
+      151.47,
+      348.48,
+      248.61641666666668
+    ],
+    "duration_h": [
+      1.04,
+      7.99,
+      4.502750000000001
+    ],
+    "composition_pct": [
+      1.018,
+      4.995,
+      3.080995833333333
+    ]
+  },
+  "target_range": [
+    211.24,
+    350.23
+  ],
+  "metrics": {
+    "MAE": 7.2857078899132945,
+    "RMSE": 9.220370367486332,
+    "R2": 0.8989759775117183,
+    "CV_RMSE": 8.122262949520913,
+    "CV_R2": 0.9161768832998447
+  }
+}
